@@ -2,7 +2,7 @@
 
 - We use [Trello](https://trello.com/b/UGVezERW/mainboard) for scheduling high-level work. For actual feature work, use Github issues. It's okay if there's some redundancy, and there's no need to cross-reference, but if there's lots of context, keep the bulk of it in Github and link back to Trello where appropriate.
 
-  *Rationale*: Github issues are easier to reference from commits and pull requests, but Trello's UI makes time clearer.
+  *Rationale*: Github issues are easier to reference from commits and pull requests, but Trello's UI makes time clearer. [mrdomino says: I don't know about this one. I'd prefer to keep everything in one place, but I don't want to force Trello links in commit messages.]
 
 - Commit messages should be one of the following formats:
 
