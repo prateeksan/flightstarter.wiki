@@ -42,3 +42,5 @@
 - Use squash-and-rebase from Github's pull request UI. Don't create explicit merge commits.
 
   *Rationale*: in most UIs, the contents of merge commits are invisible even if they are non-trivial (i.e. if there were conflicts.) It's very easy and common to botch merges, leading to mysterious situations where you thought you did a feature, the history shows you did the feature, but the feature isn't present in master. With squashed commits, history is just a sequence of diffs without any funny business.
+
+- Don't let any of the conventions get in your way. If following a convention impedes your progress, just break the convention.
