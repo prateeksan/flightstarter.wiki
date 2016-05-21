@@ -1,0 +1,1 @@
+We want to be able to convert textual addresses to latitude/longitude points and vice versa. We access [Google's Geocoding API](https://developers.google.com/maps/documentation/geocoding/intro) for this, via the [Geocoder gem](https://github.com/alexreisner/geocoder).
