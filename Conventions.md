@@ -1,3 +1,7 @@
+- Use factories in feature tests. Avoid them in unit tests.
+
+  *Rationale*: factories allow you to build objects while omitting irrelevant details. These make specs more readable and robust against unrelated changes, but hides complexity. For features, this tradeoff is good; we want the spec to read like a description of the intended behavior without any irrelevant stuff in it. For unit tests, this tradeoff is bad; we want to see precisely what our dependencies are and how we expect them to behave.
+
 - Feature branches with arbitrary naming convention.
 
 - We use [Trello](https://trello.com/b/UGVezERW/mainboard) for scheduling high-level work. For actual feature work, use Github issues. It's okay if there's some redundancy, and there's no need to cross-reference, but if there's lots of context, keep the bulk of it in Github and link back to Trello where appropriate.
